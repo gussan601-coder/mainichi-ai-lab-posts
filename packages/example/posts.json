@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-04",
+  "status": "draft",
+  "note": "書き方の見本です。投稿しないでください。",
+  "posts": [
+    {
+      "id": "20270104-10-ig",
+      "time": "10:00",
+      "platform": "instagram",
+      "kind": "carousel",
+      "title": "間違い探し（やさしい）",
+      "media": ["machigai-easy-01-cover.jpg", "machigai-easy-02-question.jpg", "machigai-easy-03-hint.jpg", "machigai-easy-04-answer.jpg"],
+      "caption": "（captions.md から差し込んだ本文がそのまま入ります）"
+    },
+    {
+      "id": "20270104-10-tiktok",
+      "time": "10:00",
+      "platform": "tiktok",
+      "kind": "photo",
+      "title": "間違い探し（やさしい）",
+      "media": ["machigai-easy-01-cover.jpg", "machigai-easy-02-question.jpg", "machigai-easy-03-hint.jpg", "machigai-easy-04-answer.jpg"],
+      "caption": "（本文）"
+    },
+    {
+      "id": "20270104-10-yt",
+      "time": "10:00",
+      "platform": "youtube",
+      "kind": "video",
+      "media": ["machigai-easy-shorts.mp4"],
+      "title": "（40字以内のタイトル）",
+      "description": "（説明文）",
+      "youtube": {"type": "short", "privacy": "public", "made_for_kids": false, "ai_generated": true}
+    }
+  ]
+}
