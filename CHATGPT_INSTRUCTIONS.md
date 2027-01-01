@@ -9,6 +9,8 @@
 3. `posts` の1行ずつ、`platform`・`time`（日本時間）・`media`・本文を、そのまま入れて予約する。
    - YouTube は `youtube` の設定（`type`: `short` か `video`、公開範囲、子ども向けかどうか、AI生成の表示）をそのとおりにする。
    - 本文・タイトル・画像・動画は **変えない・足さない・省かない**。ハッシュタグも書いてあるものだけ。
+   - 画像・動画は、`media` のファイル名を次のURLの末尾に付けて取得し、その順番のまま Metricool にアップロードする：`https://raw.githubusercontent.com/gussan601-coder/mainichi-ai-lab-posts/main/packages/YYYY-MM-DD/<ファイル名>`
+   - Instagram・TikTok の `title` は **管理用の名前** です。投稿には入れず、`caption` だけを本文に入れる（報告の表のタイトル欄には使う）。YouTube は `title` を動画のタイトルに、`description` を説明欄に入れる。
 4. 予約を保存したら、Planner の一覧で時刻とタイトルを確かめる。保存が遅いときは、連打・作り直しをしない（実は保存されていることがある）。
 5. 公開時刻を過ぎたら、各投稿が Published になり、公開URLがあるか確かめる。Pending / Awaiting confirmation は「まだ」であって失敗ではない。再投稿しない。
 6. 最後に、次の表で報告する：日付・時刻・媒体・タイトル・状態（予約済み／公開済み／失敗）・公開URL・メモ。
