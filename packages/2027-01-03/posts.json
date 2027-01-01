@@ -1,6 +1,6 @@
 {
   "date": "2027-01-03",
-  "status": "hold",
+  "status": "ready",
   "note": "まだ投稿しないでください（status が ready のときだけ投稿）。",
   "posts": [
     {
