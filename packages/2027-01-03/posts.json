@@ -1,0 +1,140 @@
+{
+  "date": "2027-01-03",
+  "status": "hold",
+  "note": "まだ投稿しないでください（status が ready のときだけ投稿）。",
+  "posts": [
+    {
+      "id": "20270103-10-ig",
+      "time": "10:00",
+      "platform": "instagram",
+      "kind": "carousel",
+      "title": "間違い探し（ふつう）",
+      "media": [
+        "10-machigai-normal-01-cover.jpg",
+        "10-machigai-normal-02-question.jpg",
+        "10-machigai-normal-03-hint.jpg",
+        "10-machigai-normal-04-answer.jpg"
+      ],
+      "caption": "AIで制作したオリジナルの間違い探し（ふつう）です。\n違いは10こ。60秒で全部見つけられる？\n\n町の絵を上下でよく見比べてください。10この違いがあります。\n\n見つけたら、コメントで「7こ」「10こ！」のように数を教えてください。\n答えはほかの人のために書かないでおいてもらえると助かります。\n\n3枚目は、区画ごとの違いの数のヒントです。答えは最後の画像にあります。\n\n#間違い探し #AIイラスト #頭の体操 #毎日AI実験室"
+    },
+    {
+      "id": "20270103-10-tiktok",
+      "time": "10:00",
+      "platform": "tiktok",
+      "kind": "photo",
+      "title": "間違い探し（ふつう）",
+      "media": [
+        "10-machigai-normal-01-cover.jpg",
+        "10-machigai-normal-02-question.jpg",
+        "10-machigai-normal-03-hint.jpg",
+        "10-machigai-normal-04-answer.jpg"
+      ],
+      "caption": "AIで制作したオリジナルの間違い探し（ふつう）です。違いは10こ、60秒で全部見つけられる？見つけた数だけコメントで教えてください。3枚目は区画ごとの数のヒント、答えは最後の画像に。 #間違い探し #AIイラスト #頭の体操"
+    },
+    {
+      "id": "20270103-10-yt",
+      "time": "10:00",
+      "platform": "youtube",
+      "kind": "video",
+      "media": [
+        "10-machigai-normal-shorts.mp4"
+      ],
+      "title": "違いは10こ。50秒で見つけられる？【AI制作・ふつう】",
+      "description": "AIで制作したオリジナルの間違い探し（ふつう）です（AI生成の画像です）。\n町の2枚の絵に、違いが10こあります。50秒で探してみてください。答えは動画の最後に、番号付きの丸で出ます。\n見つけた数だけ、コメントで教えてください。\n#間違い探し #頭の体操 #Shorts",
+      "youtube": {
+        "type": "short",
+        "privacy": "public",
+        "made_for_kids": false,
+        "ai_generated": true
+      }
+    },
+    {
+      "id": "20270103-15-ig",
+      "time": "15:00",
+      "platform": "instagram",
+      "kind": "carousel",
+      "title": "迷路（難しい）",
+      "media": [
+        "15-maze-hard-01-cover.jpg",
+        "15-maze-hard-02-question.jpg",
+        "15-maze-hard-03-answer.jpg"
+      ],
+      "caption": "AIで制作したオリジナルの迷路（難しい）です。\nスタートからゴールまで、60秒でゴールできる？\n\n指でなぞっても、目だけで追ってもかまいません。\n\nゴールできたら、コメントで「ゴール！」と教えてください。\n何秒かかったかも書いてもらえるとうれしいです。\n\n答え（正しい道）は最後の画像にあります。\n\n#迷路 #脳トレ #頭の体操 #AIイラスト #毎日AI実験室"
+    },
+    {
+      "id": "20270103-15-tiktok",
+      "time": "15:00",
+      "platform": "tiktok",
+      "kind": "photo",
+      "title": "迷路（難しい）",
+      "media": [
+        "15-maze-hard-01-cover.jpg",
+        "15-maze-hard-02-question.jpg",
+        "15-maze-hard-03-answer.jpg"
+      ],
+      "caption": "AIで制作したオリジナルの迷路（難しい）です。スタートからゴールまで、60秒でゴールできる？ゴールできたらコメントで「ゴール！」と教えてください。正しい道は最後の画像に。 #迷路 #脳トレ #頭の体操"
+    },
+    {
+      "id": "20270103-15-yt",
+      "time": "15:00",
+      "platform": "youtube",
+      "kind": "video",
+      "media": [
+        "15-maze-normal-shorts.mp4"
+      ],
+      "title": "20秒でゴールできる？AI制作の迷路【ふつう】",
+      "description": "AIで制作したオリジナルの迷路（ふつう）です（AI生成の画像です）。\nスタートからゴールまで、20秒で目で道を追ってみてください。正しい道は動画の最後に出ます。\nゴールできたら、コメントで教えてください。\n#迷路 #脳トレ #Shorts",
+      "youtube": {
+        "type": "short",
+        "privacy": "public",
+        "made_for_kids": false,
+        "ai_generated": true
+      }
+    },
+    {
+      "id": "20270103-20-ig",
+      "time": "20:00",
+      "platform": "instagram",
+      "kind": "carousel",
+      "title": "間違い探し（すごく難しい）",
+      "media": [
+        "20-machigai-expert-01-cover.jpg",
+        "20-machigai-expert-02-question.jpg",
+        "20-machigai-expert-03-hint.jpg",
+        "20-machigai-expert-04-answer.jpg"
+      ],
+      "caption": "AIで制作したオリジナルの間違い探し（すごく難しい）です。\n違いは10こ。60秒で全部見つけられる？\n\n公園の絵を上下でよく見比べてください。10この違いがあります。\n\n見つけたら、コメントで「7こ」「10こ！」のように数を教えてください。\n答えはほかの人のために書かないでおいてもらえると助かります。\n\n3枚目は、区画ごとの違いの数のヒントです。答えは最後の画像にあります。\n\n#間違い探し #AIイラスト #頭の体操 #毎日AI実験室"
+    },
+    {
+      "id": "20270103-20-tiktok",
+      "time": "20:00",
+      "platform": "tiktok",
+      "kind": "photo",
+      "title": "間違い探し（すごく難しい）",
+      "media": [
+        "20-machigai-expert-01-cover.jpg",
+        "20-machigai-expert-02-question.jpg",
+        "20-machigai-expert-03-hint.jpg",
+        "20-machigai-expert-04-answer.jpg"
+      ],
+      "caption": "AIで制作したオリジナルの間違い探し（すごく難しい）です。違いは10こ、60秒で全部見つけられる？見つけた数だけコメントで教えてください。3枚目は区画ごとの数のヒント、答えは最後の画像に。 #間違い探し #AIイラスト #頭の体操"
+    },
+    {
+      "id": "20270103-20-yt",
+      "time": "20:00",
+      "platform": "youtube",
+      "kind": "video",
+      "media": [
+        "20-machigai-expert-shorts.mp4"
+      ],
+      "title": "違いは10こ。50秒で見つけられる？【AI制作・すごく難しい】",
+      "description": "AIで制作したオリジナルの間違い探し（すごく難しい）です（AI生成の画像です）。\n公園の2枚の絵に、違いが10こあります。50秒で探してみてください。答えは動画の最後に、番号付きの丸で出ます。\n見つけた数だけ、コメントで教えてください。\n#間違い探し #頭の体操 #Shorts",
+      "youtube": {
+        "type": "short",
+        "privacy": "public",
+        "made_for_kids": false,
+        "ai_generated": true
+      }
+    }
+  ]
+}
